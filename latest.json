@@ -1,9 +1,9 @@
 {
- "version": "0.1.0",
- "code": 1,
+ "version": "0.1.1",
+ "code": 2,
  "date": "2026-12-23",
- "windows": "EEStudyOpen_Setup_v0.1.0.exe",
- "windows_sha256": "1bd6b7859c12e648bc20ced7cc9cfef5eb9621f5544e9d63e51f1d0886f970f9",
- "android": "EEStudyOpen_v0.1.0.apk",
- "android_sha256": "30275c102f3175aa62177a2d1927f41e4b1e0c8026d7273ff031f8156bc54a65"
+ "windows": "EEStudyOpen_Setup_v0.1.1.exe",
+ "windows_sha256": "bd3ff2bb8e30d8f75d5c09edd4a87ab7ae326020fd158c85f848917798bc313c",
+ "android": "EEStudyOpen_v0.1.1.apk",
+ "android_sha256": "483470c40e233f8085de0ba11bc9341195c429f928514c711284514c8fc84438"
 }

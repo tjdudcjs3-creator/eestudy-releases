@@ -1,0 +1,9 @@
+{
+ "version": "0.1.0",
+ "code": 1,
+ "date": "2026-12-23",
+ "windows": "EEStudyOpen_Setup_v0.1.0.exe",
+ "windows_sha256": "1bd6b7859c12e648bc20ced7cc9cfef5eb9621f5544e9d63e51f1d0886f970f9",
+ "android": "EEStudyOpen_v0.1.0.apk",
+ "android_sha256": "30275c102f3175aa62177a2d1927f41e4b1e0c8026d7273ff031f8156bc54a65"
+}

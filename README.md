@@ -1,5 +1,7 @@
 # 전기기사 필기 새문제 (설치 파일 배포용)
 
+**다운로드 페이지: https://tjdudcjs3-creator.github.io/eestudy-releases/** (항상 최신 버전)
+
 전기기사 필기 학습 앱 **"전기기사 필기 새문제"**의 설치 파일과 자동 업데이트 정보를 올리는 저장소입니다. 설치된 앱은 이 저장소의 `latest.json`(서명 포함)을 읽어 새 버전을 찾습니다.
 
 - 갤럭시(Android): `EEStudyOpen_v<버전>.apk`
